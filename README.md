@@ -1,5 +1,7 @@
 # stipend.sh
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stipend-sh-stipend-59a1d2db/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stipend-sh-stipend-59a1d2db)
+
 A non-custodial USDC wallet on Base that an AI agent installs by itself, with
 spending limits enforced below the instruction layer.
 
